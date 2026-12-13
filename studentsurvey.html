@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">Student Survey</h1>
+    <p id="description">Please fill out the following survey Form</p>
+
+    <form id="surveyform">
+    <label for="name">NAME:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    <br><br>
+
+    <label for="email">EMAIL:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    <br><br>
+
+    <label for="age">AGE:</label>
+    <input type="number" id="age" name="age" placeholder="Enter your age" required>
+    <br><br>
+
+    <label for="gender">Select Gender:</label>
+    <br>
+    <input type="radio" id="gender" name="gender" value="male" required> Male
+    <input type="radio" id="gender" name="gender" value="female" required> Female
+    <br><br>
+
+    <p>Select your course of interest:</p>
+    <select id="course" name="course" required>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+    </select>
+    <br><br>
+
+    <p>What is your favorite Stream?</p>
+    <input type="radio" id="maths" name="stream" value="maths" required>
+    <label for="stream">Maths</label>
+    <input type="radio" id="science" name="stream" value="science" required>
+    <label for="stream">Science</label>
+    <br><br>
+
+    <p>Course your intrested in?</p>
+    <select id="course" name="course" required>
+        <option value="cse">CSE</option>
+        <option value="ece">ECE</option>
+        <option value="eee">EEE</option>
+        <option value="civil">CIVIL</option>
+        <option value="mech">MECH</option>
+    </select>
+    <br><br>
+
+    <p>Select your other interests:</p>
+    <input type="checkbox" id="sports" name="interest" value="sports">
+    <label for="interest">Sports</label>
+    <input type="checkbox" id="music" name="interest" value="music">
+    <label for="interest">Music</label>
+    <input type="checkbox" id="reading" name="interest" value="reading">
+    <label for="interest">Reading</label>
+    <input type="checkbox" id="travelling" name="interest" value="traveling">
+    <label for="interest">Travelling</label>
+    <input type="checkbox" id="editing" name="interest" value="editing">
+    <label for="interest">Editing</label>
+    <input type="checkbox" id="gaming" name="interest" value="gaming">
+    <label for="interest">Gaming</label>
+    <br><br>
+    
+    <label for="comments">Comments:</label>
+    <br>
+    <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Enter your comments here..."></textarea>
+    <br><br>
+    <button type="submit">SUBMIT</button>
+</form>
+</body>
+</html>
